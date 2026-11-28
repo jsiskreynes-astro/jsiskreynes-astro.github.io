@@ -12,6 +12,7 @@ A full list of publications, along with selected conference abstracts, can be fo
 
 - *Probing the X-Ray Structure of the z= 2.38 Strongly Lensed Quasar J1721+8842, the First Einstein Zig-Zag Lens, Down to 140 pc.* <br>
 Eades, Charlotte A.; **Sisk-Reynés, Júlia M.**; Schwartz, Daniel A. & Barnacka, Anna. <br>
+Paper by a student whom I have mentored. <br>
 November 2026. Accepted for publication in ApJ. <br>
 [Preprint](https://arxiv.org/pdf/2611.31386) <br>
 
