@@ -18,7 +18,7 @@ November 2026. Accepted for publication in ApJ. <br>
 - *MUSE spectroscopy of the compact dual AGN in the z=3.273 radio-loud gravitational lens MG B2016+112.* <br>
 Huyan, Jianghao & **Sisk-Reynés, Júlia M.** (co-first-authors), et al. <br>
 November 2026. Accepted for publication in ApJL. <br>
-[Submitted version preprint](https://arxiv.org/abs/2609.31826) <br>
+[Preprint](https://arxiv.org/abs/2609.31826) <br>
 
 - *Chandra X-ray Spectral Evidence of the Dual AGN Nature of the Gravitational lens MG B2016+112 at z=3.273 with 175 pc separation.* <br>
 Schwartz, Daniel A.; **Sisk-Reynés, Júlia M.** & Barnacka, Anna. <br>
