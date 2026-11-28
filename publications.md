@@ -18,6 +18,7 @@ November 2026. Accepted for publication in ApJ. <br>
 
 - *MUSE spectroscopy of the compact dual AGN in the z=3.273 radio-loud gravitational lens MG B2016+112.* <br>
 Huyan, Jianghao & **Sisk-Reynés, Júlia M.** (co-first-authors), et al. <br>
+Analysis led by a student whom I have mentored.
 November 2026. Accepted for publication in ApJL. <br>
 [Preprint](https://arxiv.org/abs/2609.31826) <br>
 
