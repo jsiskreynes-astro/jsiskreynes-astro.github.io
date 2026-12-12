@@ -99,6 +99,6 @@ February 2022, MNRAS, 510, 1, pp.1264-1277. <br>
 ## Submitted
 
 - *Probing very light axion-like particles using the X-ray transparency of galaxy clusters with NewAthena/X-IFU.* <br>
- **Sisk-Reynés, Júlia M.**, Hiscocks, H., Domínguez Fernández P., ZuHone J., Nguyen T. T. Q., Konietzka R., Reynolds C. S., Wallage T. & Peca A. <br>
+ **Sisk-Reynés, Júlia M.**, et al. <br>
 December 2026. <br>
-Submitted to JHEAp for the NewAthena Special Issue after an internal review by the Editorial Board. <br>
+Submitted to JHEAP for the NewAthena Special Issue after an internal review by the Editorial Board. <br>
