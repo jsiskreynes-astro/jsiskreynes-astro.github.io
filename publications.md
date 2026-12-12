@@ -85,7 +85,7 @@ March 2023, Memorie della Società Astronomica Italiana, 94, 3, p.26.  <br>
 June 2022, MNRAS, 514, 2, pp. 2568–2580. <br>
 [Publisher](https://academic.oup.com/mnras/article/514/2/2568/6612076?login=false) <br>
 [Press Release](https://chandra.harvard.edu/press/22_releases/press_063022.html) and [Accompanying Blog Post](https://chandra.harvard.edu/blog/node/817) <br>
-[NASA](https://www.nasa.gov/image-article/chandra-shows-giant-black-hole-spins-slower-than-peers/)[The University of Cambridge](https://www.cam.ac.uk/research/news/chandra-observatory-shows-black-hole-spins-slower-than-its-peers)[The Independent](https://www.independent.co.uk/space/massive-black-hole-slow-spin-b2114174.html)
+[NASA](https://www.nasa.gov/image-article/chandra-shows-giant-black-hole-spins-slower-than-peers/) [The University of Cambridge](https://www.cam.ac.uk/research/news/chandra-observatory-shows-black-hole-spins-slower-than-its-peers) [The Independent](https://www.independent.co.uk/space/massive-black-hole-slow-spin-b2114174.html)
 
 - *How Do Magnetic Field Models Affect Astrophysical Limits on Light Axion-like Particles? An X-Ray Case Study with NGC 1275.*  <br>
 Matthews, James H.; Marsh, M. C. David; Reynolds, Christopher S., **Sisk-Reynés, Júlia M.** & Rodman, Payton E.  <br>
