@@ -22,7 +22,7 @@ Analysis led by a student whom I have mentored. <br>
 November 2026. Accepted for publication in ApJL. <br>
 [Publisher](https://iopscience.iop.org/article/10.3847/2041-8213/aec41d) <br>
 [Press Release](https://chandra.harvard.edu/press/26_releases/press_120926.html) <br>
-[NASA](https://www.nasa.gov/image-article/close-black-hole-pair-confirmed-by-chandra/)[CNN](https://edition.cnn.com/2026/12/10/science/supermassive-black-holes-possible-collision-course) [Reuters](https://www.reuters.com/science/astronomers-spot-two-supermassive-black-holes-close-proximity-2026-12-11/) <br>
+[NASA](https://www.nasa.gov/image-article/close-black-hole-pair-confirmed-by-chandra/) [CNN](https://edition.cnn.com/2026/12/10/science/supermassive-black-holes-possible-collision-course) [Reuters](https://www.reuters.com/science/astronomers-spot-two-supermassive-black-holes-close-proximity-2026-12-11/) <br>
 
 - *Chandra X-ray Spectral Evidence of the Dual AGN Nature of the Gravitational lens MG B2016+112 at z=3.273 with 175 pc separation.* <br>
 Schwartz, Daniel A.; **Sisk-Reynés, Júlia M.** & Barnacka, Anna. <br>
