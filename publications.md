@@ -20,12 +20,15 @@ November 2026. Accepted for publication in ApJ. <br>
 Huyan, Jianghao & **Sisk-Reynés, Júlia M.** (co-first-authors), et al. <br>
 Analysis led by a student whom I have mentored. <br>
 November 2026. Accepted for publication in ApJL. <br>
-[Preprint](https://arxiv.org/abs/2609.31826) <br>
+[Publisher](https://iopscience.iop.org/article/10.3847/2041-8213/aec41d) <br>
+[Press Release](https://chandra.harvard.edu/press/26_releases/press_120926.html) <br>
+[CNN](https://edition.cnn.com/2026/12/10/science/supermassive-black-holes-possible-collision-course) [Reuters](https://www.reuters.com/science/astronomers-spot-two-supermassive-black-holes-close-proximity-2026-12-11/) <br>
 
 - *Chandra X-ray Spectral Evidence of the Dual AGN Nature of the Gravitational lens MG B2016+112 at z=3.273 with 175 pc separation.* <br>
 Schwartz, Daniel A.; **Sisk-Reynés, Júlia M.** & Barnacka, Anna. <br>
 October 2026. Accepted for publication in ApJL. <br>
-[Preprint](https://arxiv.org/pdf/2609.38590) <br>
+[Publisher](https://iopscience.iop.org/article/10.3847/1538-4357/aeaed4) <br>
+[Press Release](https://chandra.harvard.edu/press/26_releases/press_120926.html) <br>
 
 - *Speeding up Gravitational Lens Mass Models with Machine Learning: Applications in X-ray Astronomy.* <br>
 Ostridge, Alex; Martínez-Galarza, Rafael; **Sisk-Reynés, Júlia M.**, Schwartz, Daniel A. & Barnacka, Anna. <br>
@@ -97,5 +100,5 @@ February 2022, MNRAS, 510, 1, pp.1264-1277. <br>
 
 - *Probing very light axion-like particles using the X-ray transparency of galaxy clusters with NewAthena/X-IFU.* <br>
  **Sisk-Reynés, Júlia M.**, Hiscocks, H., Domínguez Fernández P., ZuHone J., Nguyen T. T. Q., Konietzka R., Reynolds C. S., Wallage T. & Peca A. <br>
-October 2026. <br>
-To be submitted to JHEAp NewAthena Special Issue after internal review. <br>
+December 2026. <br>
+Submitted to JHEAp for the NewAthena Special Issue after an internal review by the Editorial Board. <br>
