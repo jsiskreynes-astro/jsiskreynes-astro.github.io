@@ -19,14 +19,14 @@ November 2026. Accepted for publication in ApJ. <br>
 - *MUSE spectroscopy of the compact dual AGN in the z=3.273 radio-loud gravitational lens MG B2016+112.* <br>
 Huyan, Jianghao & **Sisk-Reynés, Júlia M.** (co-first-authors), et al. <br>
 Analysis led by a student whom I have mentored. <br>
-November 2026. Accepted for publication in ApJL. <br>
+December 2026, ApJL, 1013, L8. <br>
 [Publisher](https://iopscience.iop.org/article/10.3847/2041-8213/aec41d) <br>
 [Press Release](https://chandra.harvard.edu/press/26_releases/press_120926.html) <br>
 [NASA](https://www.nasa.gov/image-article/close-black-hole-pair-confirmed-by-chandra/) [CNN](https://edition.cnn.com/2026/12/10/science/supermassive-black-holes-possible-collision-course) [Reuters](https://www.reuters.com/science/astronomers-spot-two-supermassive-black-holes-close-proximity-2026-12-11/) <br>
 
 - *Chandra X-ray Spectral Evidence of the Dual AGN Nature of the Gravitational lens MG B2016+112 at z=3.273 with 175 pc separation.* <br>
 Schwartz, Daniel A.; **Sisk-Reynés, Júlia M.** & Barnacka, Anna. <br>
-October 2026. Accepted for publication in ApJL. <br>
+December 2026, ApJ, 1013, 132. <br>
 [Publisher](https://iopscience.iop.org/article/10.3847/1538-4357/aeaed4) <br>
 [Press Release](https://chandra.harvard.edu/press/26_releases/press_120926.html) <br>
 
@@ -100,6 +100,7 @@ February 2022, MNRAS, 510, 1, pp.1264-1277. <br>
 ## Submitted
 
 - *Probing very light axion-like particles using the X-ray transparency of galaxy clusters with NewAthena/X-IFU.* <br>
- **Sisk-Reynés, Júlia M.**, et al. <br>
+ **Sisk-Reynés, Júlia M.**, Hisocks, Henry, et al. <br>
+Most analysis led by a student whom I have mentored. <br> 
 December 2026. <br>
-Submitted to JHEAP for the NewAthena Special Issue after an internal review by the Editorial Board. <br>
+Submitted to JHEAP as an accepted paper to the NewAthena Special Issue. <br>
