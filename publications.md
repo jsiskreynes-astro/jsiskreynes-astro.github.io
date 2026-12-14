@@ -76,7 +76,7 @@ July 2023, ApJ, 951, 1, id.5, 17 pp.  <br>
 [Press Release](https://www.the-athena-x-ray-observatory.eu/en/node/796) <br>
 
 - *Current and Future constraints on Very-Light Axion-Like Particles from X-ray observations of cluster-hosted Active Galaxies.*  <br>
-**Sisk-Reynés, Júlia M.**, Reynolds, Christopher S., & Matthews, James H.  <br>
+**Sisk-Reynés, Júlia M.**, et al. <br>
 March 2023, Memorie della Società Astronomica Italiana, 94, 3, p.26.  <br>
 [arXiv](https://arxiv.org/abs/2304.08513) <br>
 
@@ -88,7 +88,7 @@ June 2022, MNRAS, 514, 2, pp. 2568–2580. <br>
 [NASA](https://www.nasa.gov/image-article/chandra-shows-giant-black-hole-spins-slower-than-peers/) [The University of Cambridge](https://www.cam.ac.uk/research/news/chandra-observatory-shows-black-hole-spins-slower-than-its-peers) [The Independent](https://www.independent.co.uk/space/massive-black-hole-slow-spin-b2114174.html)
 
 - *How Do Magnetic Field Models Affect Astrophysical Limits on Light Axion-like Particles? An X-Ray Case Study with NGC 1275.*  <br>
-Matthews, James H.; Marsh, M. C. David; Reynolds, Christopher S., **Sisk-Reynés, Júlia M.** & Rodman, Payton E.  <br>
+Matthews, James H.; Marsh, M. C. David; Reynolds, Christopher S.; **Sisk-Reynés, Júlia M.** & Rodman, Payton E.  <br>
 May 2022, ApJ, 930, 1, id.90, 17 pp. <br>
 [Publisher](https://iopscience.iop.org/article/10.3847/1538-4357/ac5625) <br>
 
@@ -100,7 +100,7 @@ February 2022, MNRAS, 510, 1, pp.1264-1277. <br>
 ## Submitted
 
 - *Probing very light axion-like particles using the X-ray transparency of galaxy clusters with NewAthena/X-IFU.* <br>
- **Sisk-Reynés, Júlia M.**, Hisocks, Henry, et al. <br>
-Most analysis led by a student whom I have mentored. <br> 
+ **Sisk-Reynés, Júlia M.**; Hisocks, Henry, et al. <br>
+Some analysis led by a student whom I have mentored. <br> 
 December 2026. <br>
-Submitted to JHEAP as an accepted paper to the NewAthena Special Issue. <br>
+Submitted to JHEAP. Paper selected for inclusion in the NewAthena Special Issue. <br>
